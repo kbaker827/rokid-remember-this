@@ -1,5 +1,7 @@
 # Remember This — Visual Log for Rokid Glasses
 
+[![Buy Me a Coffee](https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png)](https://buymeacoffee.com/goofoo)
+
 A hands-free visual diary app for [Rokid Glasses](https://www.rokid.com/). Arm capture with a
 button press on the glasses, say "remember this" (optionally followed by a spoken note), and the
 glasses snap a photo and record the audio. A paired Android phone app auto-captions the photo and
